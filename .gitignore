@@ -45,3 +45,11 @@ app-example
 # editor / tool settings (each member keeps their own)
 .idea/
 .claude/
+
+# secrets and signing files: never commit these
+.env
+.env.*
+*.keystore
+credentials.json
+google-services.json
+GoogleService-Info.plist
