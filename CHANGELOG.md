@@ -1,5 +1,11 @@
 # Update history
 
+## Version 1.1 - 5 December 2026
+
+**Repository**
+- `ayojon` is now the only home of the backend. The `AyojonBackend` folder on the PC syncs with it directly, so `ayojon-backend` can be deleted.
+- The sync script can do the same for the frontend once `ayojon-frontend` is deleted. The steps are in [`scripts/README.md`](scripts/README.md).
+
 ## Version 1.0 - 4 December 2026
 
 **Repository**

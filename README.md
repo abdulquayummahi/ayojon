@@ -21,7 +21,7 @@ Built with **React Native**, **Expo** and **Expo Router**.
 - [Set it up](#set-it-up)
 - [Demo logins](#demo-logins)
 - [Folders](#folders)
-- [Keeping the repositories in step](#keeping-the-repositories-in-step)
+- [Keeping the folders in step](#keeping-the-folders-in-step)
 - [Ideas for later](#ideas-for-later)
 
 ## Project timeline
@@ -113,14 +113,14 @@ Everything is kept in memory, so reloading the app resets the demo data.
 | Folder | What is inside | Also kept in |
 | --- | --- | --- |
 | [`frontend`](frontend) | The mobile app (midterm) | [ayojon-frontend](https://github.com/abdulquayummahi/ayojon-frontend) |
-| [`backend`](backend) | The API (final term, not started yet) | [ayojon-backend](https://github.com/abdulquayummahi/ayojon-backend) |
+| [`backend`](backend) | The API (final term, not started yet) | |
 | [`docs`](docs) | Screenshots | |
-| [`scripts`](scripts) | Keeps this repository and the two above in step | |
+| [`scripts`](scripts) | Keeps this repository and the folders on the PC in step | |
 
-## Keeping the repositories in step
+## Keeping the folders in step
 
-The frontend and backend each also live in their own repository. Changes made in
-either place are carried across with one command, run from this folder:
+The frontend and backend each also have a folder of their own on the PC. Changes made in
+any of them are carried across with one command, run from this folder:
 
 ```powershell
 .\scripts\sync.ps1
