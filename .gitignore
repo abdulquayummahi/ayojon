@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.expo/
+web-build/
+coverage/
+*.tsbuildinfo
+.env
+.env.*
+!.env.example
+.idea/
+.claude/
+*.log
+*.keystore
+*.jks
+*.apk
+*.aab
