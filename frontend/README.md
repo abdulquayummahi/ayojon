@@ -5,11 +5,11 @@ registrations and check in attendees, while students discover and book them.
 
 **Group 2 · Nexus Devs** — Mobile Application Development with React Native & Expo, Fall 2026-27
 
-| Member                | Student ID   | Work package                                   |
-| --------------------- | ------------ | ---------------------------------------------- |
-| ABDUL QUAYUM MAHI     | _(add ID)_   | Authentication, roles & profiles; QR check-in  |
-| MD. MUSFIKUZZAMAN     | _(add ID)_   | Discovery & saved events; booking & tickets    |
-| MD SHOHAG SHAHJAHAN   | _(add ID)_   | Shared setup; organizer events & attendees     |
+| Member              | GitHub                                                  | Student ID | Work package                                  |
+| ------------------- | ------------------------------------------------------- | ---------- | --------------------------------------------- |
+| ABDUL QUAYUM MAHI   | [@abdulquayummahi](https://github.com/abdulquayummahi)   | _(add ID)_ | Authentication, roles & profiles; QR check-in |
+| MD. MUSFIKUZZAMAN   | [@Md-Musfikuzzaman](https://github.com/Md-Musfikuzzaman) | _(add ID)_ | Discovery & saved events; booking & tickets   |
+| MD SHOHAG SHAHJAHAN | [@SSshohag](https://github.com/SSshohag)                 | _(add ID)_ | Shared setup; organizer events & attendees    |
 
 This is the **midterm frontend**: every screen runs on mock data kept in a
 `useReducer` + `useContext` store. Each screen shows loading, empty, error and
