@@ -5,6 +5,7 @@
 **Repository**
 - Joined `ayojon-frontend` and `ayojon-backend` into one repository, keeping every commit.
 - Added one README, this update history and a sync script that keeps all three repositories in step.
+- Added a preview picture and 13 screenshots of the app.
 
 **Frontend**
 - The midterm app: every screen, running on demo data.
