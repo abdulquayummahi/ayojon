@@ -110,6 +110,12 @@ foreach ($p in $selected) {
     if (-not (Invoke-Git $Mono @('subtree', 'push', "--prefix=$name", $p.Remote, $Branch))) {
         Stop-Sync "could not push $name/ to ayojon-$name."
     }
+    # Merge what was just pushed back in. The files are already the same, but it
+    # records the link, so the next change coming in from ayojon-$name merges cleanly.
+    Invoke-Git $Mono @('fetch', $p.Remote, $Branch) | Out-Null
+    if (-not (Invoke-Git $Mono @('subtree', 'pull', "--prefix=$name", $p.Remote, $Branch, '-m', "Link $name with ayojon-$name"))) {
+        Stop-Sync "could not link $name/ with ayojon-$name. Fix the merge in $Mono, commit, and run again."
+    }
 
     # --- 4. its own GitHub repository -> local folder --------------------------
     if ($localOk) {

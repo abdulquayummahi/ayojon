@@ -22,7 +22,7 @@ For the frontend, then the backend:
 
 1. **Local folder → its own repository.** Pulls, then pushes your commits.
 2. **Its own repository → `ayojon/<part>`.** Merges the new commits in (`git subtree pull`).
-3. **`ayojon/<part>` → its own repository.** Sends commits made here back out (`git subtree push`).
+3. **`ayojon/<part>` → its own repository.** Sends commits made here back out (`git subtree push`), then merges them back in so git remembers they are the same work.
 4. **Its own repository → local folder.** Pulls, so the folder has everything.
 
 Then it pushes `ayojon` to GitHub.
