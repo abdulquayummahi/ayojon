@@ -1,0 +1,13 @@
+# Update history
+
+## Version 1.0 - 4 December 2026
+
+**Repository**
+- Joined `ayojon-frontend` and `ayojon-backend` into one repository, keeping every commit.
+- Added one README, this update history and a sync script that keeps all three repositories in step.
+
+**Frontend**
+- The midterm app: every screen, running on demo data.
+
+**Backend**
+- Started the folder. Work begins in the final term.
