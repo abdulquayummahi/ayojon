@@ -14,6 +14,7 @@ Built with **React Native**, **Expo** and **Expo Router**.
 
 ## Contents
 
+- [Team](#team)
 - [Project timeline](#project-timeline)
 - [Who uses it](#who-uses-it)
 - [How it works](#how-it-works)
@@ -23,6 +24,14 @@ Built with **React Native**, **Expo** and **Expo Router**.
 - [Folders](#folders)
 - [Keeping the folders in step](#keeping-the-folders-in-step)
 - [Ideas for later](#ideas-for-later)
+
+## Team
+
+| Member | GitHub | Work package |
+| --- | --- | --- |
+| **Abdul Quayum Mahi** | [@abdulquayummahi](https://github.com/abdulquayummahi) | Authentication, roles and profiles; QR check-in |
+| **Md. Musfikuzzaman** | [@Md-Musfikuzzaman](https://github.com/Md-Musfikuzzaman) | Discovery and saved events; booking and tickets |
+| **Md Shohag Shahjahan** | [@SSshohag](https://github.com/SSshohag) | Shared setup; organizer events and attendees |
 
 ## Project timeline
 
